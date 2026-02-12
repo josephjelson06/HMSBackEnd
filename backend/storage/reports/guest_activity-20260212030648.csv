@@ -1,0 +1,26 @@
+Guest,Status,Check In,Check Out,Email
+Guest08 Grand,checked_out,2026-02-11T02:34:35.712923+00:00,2026-02-15T02:34:35.712923+00:00,grand-hotel.guest08@example.com
+Guest10 Grand,active,2026-02-11T02:34:35.712923+00:00,,grand-hotel.guest10@example.com
+Guest02 Grand,checked_out,2026-02-09T02:34:35.712923+00:00,2026-02-11T02:34:35.712923+00:00,grand-hotel.guest02@example.com
+Guest23 Grand,checked_out,2026-02-09T02:34:35.712923+00:00,2026-02-11T02:34:35.712923+00:00,grand-hotel.guest23@example.com
+Guest04 Grand,active,2026-02-09T02:34:35.712923+00:00,,grand-hotel.guest04@example.com
+Guest22 Grand,active,2026-02-08T02:34:35.712923+00:00,,grand-hotel.guest22@example.com
+Guest19 Grand,active,2026-02-08T02:34:35.712923+00:00,,grand-hotel.guest19@example.com
+Guest07 Grand,active,2026-02-07T02:34:35.712923+00:00,,grand-hotel.guest07@example.com
+Guest14 Grand,checked_out,2026-02-07T02:34:35.712923+00:00,2026-02-10T02:34:35.712923+00:00,grand-hotel.guest14@example.com
+Guest13 Grand,active,2026-02-06T02:34:35.712923+00:00,,grand-hotel.guest13@example.com
+Guest11 Grand,checked_out,2026-02-03T02:34:35.712923+00:00,2026-02-05T02:34:35.712923+00:00,grand-hotel.guest11@example.com
+Guest01 Grand,active,2026-02-02T02:34:35.712923+00:00,,grand-hotel.guest01@example.com
+Guest17 Grand,checked_out,2026-02-02T02:34:35.712923+00:00,2026-02-07T02:34:35.712923+00:00,grand-hotel.guest17@example.com
+Guest20 Grand,checked_out,2026-02-02T02:34:35.712923+00:00,2026-02-06T02:34:35.712923+00:00,grand-hotel.guest20@example.com
+Guest16 Grand,active,2026-02-01T02:34:35.712923+00:00,,grand-hotel.guest16@example.com
+Guest05 Grand,checked_out,2026-02-01T02:34:35.712923+00:00,2026-02-06T02:34:35.712923+00:00,grand-hotel.guest05@example.com
+Guest25 Grand,active,2026-01-31T02:34:35.712923+00:00,,grand-hotel.guest25@example.com
+Guest06 Grand,pending,,,grand-hotel.guest06@example.com
+Guest21 Grand,pending,,,grand-hotel.guest21@example.com
+Guest03 Grand,pending,,,grand-hotel.guest03@example.com
+Guest12 Grand,pending,,,grand-hotel.guest12@example.com
+Guest15 Grand,pending,,,grand-hotel.guest15@example.com
+Guest09 Grand,pending,,,grand-hotel.guest09@example.com
+Guest24 Grand,pending,,,grand-hotel.guest24@example.com
+Guest18 Grand,pending,,,grand-hotel.guest18@example.com
